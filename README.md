@@ -1,0 +1,2 @@
+# EduSmart-AI-Intelligent-Education-Personalized-Learning-Analytics-System
+An AI-powered education platform designed to improve student learning and academic performance. It provides student performance prediction, attendance tracking, at-risk student identification, personalized learning recommendations, AI-generated quizzes, and an intelligent learning chatbot using Machine Learning, Generative AI, and Data Analytics.
